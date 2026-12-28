@@ -1,0 +1,492 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080a12;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navigation */
+
+.navbar {
+    height: 78px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0b0e18;
+    border-bottom: 1px solid #202437;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #9b75ff;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #b7b9c9;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a98aff;
+}
+
+.nav-tag {
+    border: 1px solid #7654c9;
+    color: #bca5ff;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 520px;
+    padding: 85px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background:
+        radial-gradient(ellipse at 80% 50%, #35216b 0%, transparent 40%),
+        linear-gradient(120deg, #101426, #090b16);
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline, .small-heading {
+    color: #a98aff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.13;
+    margin: 22px 0;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: #a98aff;
+}
+
+.hero-content > p {
+    color: #a5a9bb;
+    line-height: 1.8;
+    max-width: 450px;
+    font-size: 14px;
+}
+
+.search-box {
+    display: flex;
+    background: #191d30;
+    border: 1px solid #37314e;
+    border-radius: 10px;
+    padding: 6px;
+    margin-top: 30px;
+    max-width: 460px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 12px;
+    color: white;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.search-box button,
+.recommend-controls button {
+    background: linear-gradient(120deg, #7955e9, #a16aff);
+    color: white;
+    border: none;
+    padding: 13px 23px;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 55px;
+    margin-top: 38px;
+}
+
+.hero-stats h3 {
+    font-size: 21px;
+}
+
+.hero-stats small {
+    display: block;
+    color: #888da4;
+    margin-top: 7px;
+}
+
+/* Hero Artwork */
+
+.hero-art {
+    width: 280px;
+    height: 280px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.art-circle {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 1px solid #8d65ef;
+    border-radius: 50%;
+    box-shadow: 0 0 80px #7848d655;
+}
+
+.art-card {
+    position: relative;
+    width: 220px;
+    height: 245px;
+    padding: 25px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #34245d, #111629);
+    border: 1px solid #8063c8;
+    box-shadow: 0 20px 60px #0008;
+    transform: rotate(5deg);
+}
+
+.art-card span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #c5afff;
+}
+
+.art-symbol {
+    font-size: 65px;
+    color: #c1a7ff;
+    margin-top: 25px;
+}
+
+.art-card h2 {
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.art-card p {
+    color: #a9a2c5;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+/* Main Sections */
+
+main {
+    padding: 65px 9%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.section-heading h2,
+.recommend-section h2 {
+    font-size: 30px;
+    margin-top: 12px;
+}
+
+.section-heading p,
+.recommend-section p {
+    color: #9297aa;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+select {
+    background: #191d30;
+    color: white;
+    border: 1px solid #37314e;
+    padding: 12px;
+    border-radius: 8px;
+    outline: none;
+}
+
+/* Genre Filters */
+
+.genre-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.genre-btn {
+    background: #151929;
+    color: #aeb2c3;
+    border: 1px solid #292d40;
+    border-radius: 25px;
+    padding: 10px 19px;
+    transition: 0.3s;
+}
+
+.genre-btn:hover,
+.genre-btn.active {
+    background: #7955e9;
+    color: white;
+    border-color: #7955e9;
+}
+
+/* Movie Cards */
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 23px;
+}
+
+.movie-card {
+    background: #131727;
+    border: 1px solid #252a3c;
+    border-radius: 13px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-7px);
+    border-color: #8c68ed;
+    box-shadow: 0 12px 35px #6542b533;
+}
+
+.movie-poster {
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(145deg, #31205b, #11182a);
+    font-size: 45px;
+}
+
+.movie-info {
+    padding: 17px;
+}
+
+.movie-info h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.movie-info p {
+    color: #9297aa;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.rating {
+    color: #ffc86b;
+    font-weight: 700;
+}
+
+/* Recommendation */
+
+.recommend-section {
+    margin-top: 85px;
+    padding: 55px;
+    border: 1px solid #48366e;
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 85% 50%, #5533a644, transparent 35%),
+        #141629;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.recommend-content {
+    max-width: 520px;
+}
+
+.recommend-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.recommend-icon {
+    font-size: 110px;
+    color: #9e7aff;
+    padding-right: 35px;
+    text-shadow: 0 0 40px #9e7aff77;
+}
+
+/* Footer */
+
+footer {
+    background: #0b0e18;
+    border-top: 1px solid #252a3c;
+    padding: 35px 10%;
+    text-align: center;
+}
+
+footer p {
+    color: #a6a9b9;
+    margin: 12px;
+    font-size: 13px;
+}
+
+footer small {
+    color: #686e83;
+}
+
+/* Responsive Design */
+
+@media (max-width: 850px) {
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero-art {
+        display: none;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .nav-tag {
+        display: none;
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    main {
+        padding: 45px 5%;
+    }
+
+    .movie-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .movie-poster {
+        height: 150px;
+    }
+
+    .recommend-section {
+        padding: 25px;
+    }
+
+    .recommend-icon {
+        display: none;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+}
+
+/* Movie poster improvements */
+
+.movie-poster {
+    position: relative;
+    flex-direction: column;
+    gap: 12px;
+    background:
+        radial-gradient(circle at top, #7251bc, transparent 65%),
+        linear-gradient(145deg, #292044, #111729);
+}
+
+.movie-poster span {
+    font-size: 65px;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover .movie-poster span {
+    transform: scale(1.18);
+}
+
+.movie-poster small {
+    color: #d6c6ff;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.no-results {
+    color: #b7b9c9;
+    padding: 30px 0;
+    grid-column: 1 / -1;
+}
+/* Real Movie Posters */
+
+.movie-poster {
+    height: 260px;
+    overflow: hidden;
+    padding: 0;
+    background: #191d30;
+}
+
+.movie-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.movie-card:hover .movie-poster img {
+    transform: scale(1.06);
+}
+
+.movie-poster span {
+    font-size: 65px;
+}
